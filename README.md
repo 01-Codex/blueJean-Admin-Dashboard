@@ -4,9 +4,7 @@ This project is inspired by the course Mastering NextJS with Interview Questions
 
 # BlueJean Admin Panel
 
-[![Live Demo](https://img.shields.io/badge/demo-live-blue)](https://blue-jean-store-admin.vercel.app/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
-[![Tech Stack](https://img.shields.io/badge/stack-Next.js%20%7C%20Prisma-%7C%20Tailwind-blue)](https://nextjs.org/)
+[![Live Demo](https://img.shields.io/badge/demo-live-blue)](https://blue-jean-admin-dashboard.vercel.app/)
 
 ---
 
